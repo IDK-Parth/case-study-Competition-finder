@@ -1,0 +1,4 @@
+.env
+.venv/
+terminal_output.txt
+__pycache__/

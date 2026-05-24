@@ -1,0 +1,25 @@
+# Web framework (replaces FastAPI)
+flask
+flask-cors
+
+# OCR (replaces Gemini Vision — runs fully local, CPU-only)
+paddlepaddle          # PaddleOCR backend (CPU build)
+paddleocr
+Pillow
+numpy < 2.4
+
+# LangChain (unchanged)
+langchain
+langchain-core 
+langchain-community
+langchain-google-genai 
+# Google Gemini (for LangChain LLM — still needed for agent reasoning)
+google-generativeai
+
+
+# Search tool
+google-search-results
+duckduckgo-search
+
+# Utilities
+python-dotenv
